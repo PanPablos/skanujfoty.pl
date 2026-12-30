@@ -1,167 +1,148 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<!-- Plik generowany: edytuj _src/ i uruchom "node _src/build.js" -->
 <html lang="pl">
 
 <head>
-  <meta charset="utf-8" />
-  <title>Digitalizacja Zdjęć - skanujfoty.pl</title>
-  <meta name="description"
-    content="Profesjonalna digitalizacja zdjęć. Skanowanie starych fotografii, albumów i dokumentów. Ocal swoje wspomnienia w formacie cyfrowym z gwarancją najwyższej staranności." />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
-  <meta name="author" content="Paweł Chrobok" />
-  <meta name="theme-color" content="#050505" />
-  <link rel="canonical" href="https://skanujfoty.pl/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digitalizacja i skanowanie zdjęć – cała Polska | skanujfoty.pl</title>
+  <meta name="description" content="Skanowanie starych zdjęć, albumów i dokumentów w 600 DPI i więcej. Wysyłasz paczkę z dowolnego miejsca w Polsce, oryginały odsyłam na mój koszt.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Paweł Chrobok">
+  <meta name="theme-color" content="#050505">
+  <link rel="canonical" href="https://skanujfoty.pl/">
 
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230c0c0c'/><rect x='23' y='18' width='54' height='62' rx='4' fill='none' stroke='%23565656' stroke-width='4'/><path d='M29 65 L45 43 L56 56 L65 45 L73 65 Z' fill='%23565656'/><circle cx='35' cy='30' r='5' fill='%23565656'/><rect x='17' y='44.5' width='66' height='7' fill='%2300a8ff'/><rect x='17' y='40' width='66' height='16' fill='%2300a8ff' opacity='0.3'/><circle cx='83' cy='48' r='5.5' fill='%2300a8ff'/></svg>">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="/favicon.ico" sizes="16x16">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="pl_PL" />
-  <meta property="og:url" content="https://skanujfoty.pl/" />
-  <meta property="og:site_name" content="skanujfoty.pl" />
-  <meta property="og:title" content="Digitalizacja Zdjęć - skanujfoty.pl" />
-  <meta property="og:description"
-    content="Profesjonalna digitalizacja zdjęć. Skanowanie starych fotografii, albumów i dokumentów. Ocal swoje wspomnienia w formacie cyfrowym." />
-  <meta property="og:image" content="https://skanujfoty.pl/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="skanujfoty.pl">
+  <meta property="og:url" content="https://skanujfoty.pl/">
+  <meta property="og:title" content="Digitalizacja i skanowanie zdjęć – cała Polska | skanujfoty.pl">
+  <meta property="og:description" content="Skanowanie starych zdjęć, albumów i dokumentów w 600 DPI i więcej. Wysyłasz paczkę z dowolnego miejsca w Polsce, oryginały odsyłam na mój koszt.">
+  <meta property="og:image" content="https://skanujfoty.pl/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="skanujfoty.pl – profesjonalna digitalizacja zdjęć i albumów">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Digitalizacja Zdjęć - skanujfoty.pl" />
-  <meta name="twitter:description"
-    content="Profesjonalna digitalizacja zdjęć. Skanowanie starych fotografii, albumów i dokumentów. Ocal swoje wspomnienia w formacie cyfrowym." />
-  <meta name="twitter:image" content="https://skanujfoty.pl/og-image.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Oswald:wght@500;700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "skanujfoty.pl - Profesjonalna Digitalizacja Zdjęć",
-    "image": "https://skanujfoty.pl/og-image.png",
-    "provider": {
-      "@type": "Person",
-      "name": "Paweł Chrobok",
-      "telephone": "+48664663603",
-      "email": "kontakt@skanujfoty.pl"
-    },
-    "url": "https://skanujfoty.pl/",
-    "areaServed": "PL",
-    "description": "Profesjonalna digitalizacja zdjęć, albumów i dokumentów. Wysyłka kurierska na terenie całej Polski."
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "W jakiej rozdzielczości skanujesz zdjęcia?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Fotografie są digitalizowane w wysokiej jakości, gwarantującej ostrość i doskonałe odwzorowanie detali, idealne do cyfrowych archiwów i późniejszego druku." }
-      },
-      {
-        "@type": "Question",
-        "name": "Czy moje zdjęcia są bezpieczne?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Oczywiście. Każda fotografia, dokument czy negatyw traktowane są z najwyższym szacunkiem i uwagą, co zapewnia ich pełne bezpieczeństwo podczas całego procesu." }
-      },
-      {
-        "@type": "Question",
-        "name": "Jak dostarczasz zeskanowane pliki?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Gotowe materiały udostępniam poprzez szyfrowany link do bezpiecznej przestrzeni w chmurze lub zapisuję na wskazanym przez Ciebie nośniku fizycznym (np. pendrive)." }
-      },
-      {
-        "@type": "Question",
-        "name": "Ile trwa realizacja?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Czas realizacji zależy od objętości materiałów, ale staram się działać sprawnie, nie idąc na kompromisy z jakością. Mniejsze archiwa digitalizuję w kilka dni." }
-      },
-      {
-        "@type": "Question",
-        "name": "Czy poprawiasz zdjęcia?",
-        "acceptedAnswer": { "@type": "Answer", "text": "W ramach usługi wykonuję podstawową obróbkę obejmującą precyzyjne kadrowanie, poziomowanie i optymalizację kontrastu, tak aby wyciągnąć ze zdjęcia to co najlepsze." }
-      }
-    ]
-  }
-  </script>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preload" href="/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=cbe7773b">
+  <script src="/script.js?v=b46acc77" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://skanujfoty.pl/#organization","name":"skanujfoty.pl","url":"https://skanujfoty.pl/","logo":{"@type":"ImageObject","url":"https://skanujfoty.pl/img/favicon-512.png","width":512,"height":512},"image":"https://skanujfoty.pl/og-image.png","telephone":"+48664663603","email":"kontakt@skanujfoty.pl","founder":{"@id":"https://skanujfoty.pl/#pawel-chrobok"},"areaServed":{"@type":"Country","name":"Polska"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+48664663603","email":"kontakt@skanujfoty.pl","areaServed":"PL","availableLanguage":"pl"}},{"@type":"Person","@id":"https://skanujfoty.pl/#pawel-chrobok","name":"Paweł Chrobok","url":"https://skanujfoty.pl/#o-mnie","worksFor":{"@id":"https://skanujfoty.pl/#organization"}},{"@type":"WebSite","@id":"https://skanujfoty.pl/#website","url":"https://skanujfoty.pl/","name":"skanujfoty.pl","inLanguage":"pl-PL","publisher":{"@id":"https://skanujfoty.pl/#organization"}},{"@type":"WebPage","@id":"https://skanujfoty.pl/#webpage","url":"https://skanujfoty.pl/","name":"Digitalizacja i skanowanie zdjęć – cała Polska | skanujfoty.pl","description":"Skanowanie starych zdjęć, albumów i dokumentów w 600 DPI i więcej. Wysyłasz paczkę z dowolnego miejsca w Polsce, oryginały odsyłam na mój koszt.","inLanguage":"pl-PL","isPartOf":{"@id":"https://skanujfoty.pl/#website"},"dateModified":"2026-12-30"},{"@type":"Service","@id":"https://skanujfoty.pl/#service","name":"Digitalizacja zdjęć","serviceType":"Digitalizacja zdjęć","description":"Skanowanie starych zdjęć, albumów i dokumentów w 600 DPI i więcej. Wysyłasz paczkę z dowolnego miejsca w Polsce, oryginały odsyłam na mój koszt.","url":"https://skanujfoty.pl/","provider":{"@id":"https://skanujfoty.pl/#organization"},"areaServed":{"@type":"Country","name":"Polska"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Usługi digitalizacji","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://skanujfoty.pl/skanowanie-zdjec/#service","name":"Skanowanie zdjęć","url":"https://skanujfoty.pl/skanowanie-zdjec/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://skanujfoty.pl/skanowanie-albumow/#service","name":"Skanowanie albumów ze zdjęciami","url":"https://skanujfoty.pl/skanowanie-albumow/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://skanujfoty.pl/skanowanie-dokumentow/#service","name":"Skanowanie dokumentów i archiwów rodzinnych","url":"https://skanujfoty.pl/skanowanie-dokumentow/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://skanujfoty.pl/renowacja-starych-zdjec/#service","name":"Cyfrowa renowacja starych zdjęć","url":"https://skanujfoty.pl/renowacja-starych-zdjec/"}}]}},{"@type":"FAQPage","@id":"https://skanujfoty.pl/#faq","mainEntity":[{"@type":"Question","name":"Ile kosztuje skanowanie zdjęć?","acceptedAnswer":{"@type":"Answer","text":"Każde zlecenie wyceniam indywidualnie. Cena zależy od liczby zdjęć lub stron albumu, ich stanu i ewentualnej renowacji. Podaj te informacje w formularzu albo zadzwoń: 664 663 603."}},{"@type":"Question","name":"Jak wysłać zdjęcia i czy to bezpieczne?","acceptedAnswer":{"@type":"Answer","text":"Zdjęcia wysyłasz kurierem lub Paczkomatem. Skorzystaj z poradnika pakowania krok po kroku. Po zakończeniu pracy odsyłam oryginały na mój koszt, zapakowane z najwyższą starannością. Dotychczas żadna przesyłka nie uległa uszkodzeniu."}},{"@type":"Question","name":"Jak długo trwa realizacja?","acceptedAnswer":{"@type":"Answer","text":"Zależy od liczby zdjęć. Standardowe zlecenie, czyli od kilkudziesięciu do kilkuset zdjęć, zamykam w kilka dni roboczych. Przy większych archiwach ustalamy termin indywidualnie przed rozpoczęciem pracy."}},{"@type":"Question","name":"W jakiej rozdzielczości skanujesz zdjęcia?","acceptedAnswer":{"@type":"Answer","text":"Skanuję w 600 DPI i więcej, dobierając rozdzielczość do wielkości odbitki. Co to oznacza w praktyce, wyjaśniam w poradniku o rozdzielczości skanowania."}},{"@type":"Question","name":"Czy poprawiasz zniszczone zdjęcia?","acceptedAnswer":{"@type":"Answer","text":"W standardzie każdy skan przechodzi kadrowanie, poziomowanie i korektę kontrastu. Głębszą renowację, czyli retusz rys, uzupełnienie ubytków i odbudowę brakujących fragmentów, wykonuję jako usługę dodatkową."}},{"@type":"Question","name":"Jak otrzymam gotowe pliki?","acceptedAnswer":{"@type":"Answer","text":"Przez szyfrowany link do pobrania z chmury. Na życzenie mogę też nagrać skany na pendrive i odesłać razem z oryginałami."}},{"@type":"Question","name":"Czy muszę wyjmować zdjęcia z albumu?","acceptedAnswer":{"@type":"Answer","text":"Nie. Album możesz wysłać w całości. Zobacz, jak wygląda skanowanie albumów."}}]}]}</script>
 </head>
 
 <body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
 
-  <header>
-    <a href="#hero" class="logo">skanuj<span class="glow">foty.pl</span></a>
-    <nav class="nav-links">
-      <a href="#o-mnie">O mnie</a>
-      <a href="#opinie">Opinie</a>
-      <a href="#jak-to-dziala">Jak to działa</a>
-      <a href="#faq">FAQ</a>
-      <a href="#kontakt">Kontakt</a>
+  <header class="site-header">
+    <a href="/" class="logo" aria-label="skanujfoty.pl – strona główna">skanuj<span class="glow">foty.pl</span></a>
+    <nav class="nav-links" id="nav" aria-label="Główna nawigacja">
+      <a href="/#uslugi">Usługi</a>
+      <a href="/#jak-to-dziala">Jak to działa</a>
+      <a href="/#o-mnie">O mnie</a>
+      <a href="/#opinie">Opinie</a>
+      <a href="/poradnik/">Poradnik</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#kontakt">Kontakt</a>
     </nav>
-    <a href="tel:+48664663603" class="header-phone" aria-label="Zadzwoń: 664 663 603">
-      <i class="fas fa-phone" aria-hidden="true"></i>
-      <span>664 663 603</span>
-    </a>
+    <a href="tel:+48664663603" class="header-phone" aria-label="Zadzwoń: 664 663 603"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg><span>664 663 603</span></a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Otwórz menu"><svg class="icon icon-open" viewBox="0 0 448 512" aria-hidden="true"><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg><svg class="icon icon-close" viewBox="0 0 384 512" aria-hidden="true"><path d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"/></svg></button>
   </header>
 
-  <main>
-
+  <main id="tresc">
     <section id="hero">
+      <picture>
+        <source type="image/avif" srcset="/img/hero-bg-768.avif 768w, /img/hero-bg-1376.avif 1376w" sizes="100vw">
+        <source type="image/webp" srcset="/img/hero-bg-768.webp 768w, /img/hero-bg-1376.webp 1376w" sizes="100vw">
+        <img class="hero-img" src="/img/hero-bg.jpg" width="1376" height="768" alt="" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="hero-shade"></div>
       <div class="glows" aria-hidden="true">
         <div class="scan-beam"></div>
-        <span style="left:6%; top:18%; animation-duration:3.2s; animation-delay:0s;"></span>
-        <span style="left:14%; top:62%; animation-duration:3.8s; animation-delay:0.6s;"></span>
-        <span style="left:23%; top:35%; animation-duration:3.4s; animation-delay:1.4s;"></span>
-        <span style="left:33%; top:74%; animation-duration:4.1s; animation-delay:0.2s;"></span>
-        <span style="left:42%; top:12%; animation-duration:3.6s; animation-delay:2.1s;"></span>
-        <span style="left:51%; top:58%; animation-duration:3.9s; animation-delay:0.9s;"></span>
-        <span style="left:60%; top:29%; animation-duration:3.3s; animation-delay:1.7s;"></span>
-        <span style="left:69%; top:80%; animation-duration:4.2s; animation-delay:0.4s;"></span>
-        <span style="left:78%; top:45%; animation-duration:3.5s; animation-delay:2.6s;"></span>
-        <span style="left:87%; top:15%; animation-duration:3.7s; animation-delay:1.1s;"></span>
-        <span style="left:93%; top:66%; animation-duration:4s; animation-delay:0.7s;"></span>
-        <span style="left:97%; top:38%; animation-duration:3.4s; animation-delay:2.3s;"></span>
+        <span style="left:6%;top:18%;animation-duration:3.2s;animation-delay:0s"></span>
+        <span style="left:14%;top:62%;animation-duration:3.8s;animation-delay:0.6s"></span>
+        <span style="left:23%;top:35%;animation-duration:3.4s;animation-delay:1.4s"></span>
+        <span style="left:33%;top:74%;animation-duration:4.1s;animation-delay:0.2s"></span>
+        <span style="left:42%;top:12%;animation-duration:3.6s;animation-delay:2.1s"></span>
+        <span style="left:51%;top:58%;animation-duration:3.9s;animation-delay:0.9s"></span>
+        <span style="left:60%;top:29%;animation-duration:3.3s;animation-delay:1.7s"></span>
+        <span style="left:69%;top:80%;animation-duration:4.2s;animation-delay:0.4s"></span>
+        <span style="left:78%;top:45%;animation-duration:3.5s;animation-delay:2.6s"></span>
+        <span style="left:87%;top:15%;animation-duration:3.7s;animation-delay:1.1s"></span>
+        <span style="left:93%;top:66%;animation-duration:4s;animation-delay:0.7s"></span>
+        <span style="left:97%;top:38%;animation-duration:3.4s;animation-delay:2.3s"></span>
       </div>
-      <div class="hero-content reveal">
-        <span class="hero-subtitle">Paweł Chrobok</span>
-        <h1 class="hero-title">Bezcenne wspomnienia<br />w cyfrowej jakości</h1>
-        <p class="hero-desc">Zabezpiecz historię swojej rodziny przed upływem czasu. Oferuję profesjonalną digitalizację
-          zdjęć, dokumentów i archiwów z wyjątkową dbałością o detale i bezpieczeństwo Twoich pamiątek.</p>
+      <div class="hero-content">
+        <h1 class="hero-title">Skanowanie <br>i digitalizacja zdjęć</h1>
+        <p class="hero-tagline">Bezcenne wspomnienia w cyfrowej jakości</p>
+        <p class="hero-desc">Zabezpiecz historię swojej rodziny przed upływem czasu. Nazywam się Paweł Chrobok i ręcznie skanuję stare zdjęcia, albumy i dokumenty z całej Polski.</p>
         <div class="hero-cta-row">
-          <a href="tel:+48664663603" class="hero-phone" aria-label="Zadzwoń: 664 663 603"><i class="fas fa-phone"
-              aria-hidden="true"></i> 664 663 603</a>
+          <a href="/#wycena" class="btn btn-primary">Zapytaj o wycenę</a>
+          <a href="tel:+48664663603" class="btn"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg> 664 663 603</a>
         </div>
+        <ul class="hero-facts">
+          <li>600 DPI i więcej</li>
+          <li>Kadrowanie i korekta w standardzie</li>
+          <li>Zwrot oryginałów na mój koszt</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="uslugi">
+      <div class="section-head reveal">
+        <h2>Co mogę dla Ciebie zeskanować</h2>
+      </div>
+      <div class="link-grid">
+        <a class="link-card" href="/skanowanie-zdjec/">
+          <svg class="icon" viewBox="0 0 576 512" aria-hidden="true"><path d="M160 32c-35.3 0-64 28.7-64 64l0 224c0 35.3 28.7 64 64 64l352 0c35.3 0 64-28.7 64-64l0-224c0-35.3-28.7-64-64-64L160 32zM396 138.7l96 144c4.9 7.4 5.4 16.8 1.2 24.6S480.9 320 472 320l-144 0-48 0-80 0c-9.2 0-17.6-5.3-21.6-13.6s-2.9-18.2 2.9-25.4l64-80c4.6-5.7 11.4-9 18.7-9s14.2 3.3 18.7 9l17.3 21.6 56-84C360.5 132 368 128 376 128s15.5 4 20 10.7zM192 128a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zM48 120c0-13.3-10.7-24-24-24S0 106.7 0 120L0 344c0 75.1 60.9 136 136 136l320 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-320 0c-48.6 0-88-39.4-88-88l0-224z"/></svg>
+          <h3>Skanowanie zdjęć</h3>
+          <p>Pojedyncze odbitki i całe pudełka. Każde zdjęcie układam na skanerze ręcznie.</p>
+          <span class="more">Zobacz szczegóły <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+        <a class="link-card" href="/skanowanie-albumow/">
+          <svg class="icon" viewBox="0 0 576 512" aria-hidden="true"><path d="M249.6 471.5c10.8 3.8 22.4-4.1 22.4-15.5l0-377.4c0-4.2-1.6-8.4-5-11C247.4 52 202.4 32 144 32C93.5 32 46.3 45.3 18.1 56.1C6.8 60.5 0 71.7 0 83.8L0 454.1c0 11.9 12.8 20.2 24.1 16.5C55.6 460.1 105.5 448 144 448c33.9 0 79 14 105.6 23.5zm76.8 0C353 462 398.1 448 432 448c38.5 0 88.4 12.1 119.9 22.6c11.3 3.8 24.1-4.6 24.1-16.5l0-370.3c0-12.1-6.8-23.3-18.1-27.6C529.7 45.3 482.5 32 432 32c-58.4 0-103.4 20-123 35.6c-3.3 2.6-5 6.8-5 11L304 456c0 11.4 11.7 19.3 22.4 15.5z"/></svg>
+          <h3>Skanowanie albumów</h3>
+          <p>Album wysyłasz w całości. Nie musisz odklejać ani wyjmować zdjęć.</p>
+          <span class="more">Zobacz szczegóły <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+        <a class="link-card" href="/skanowanie-dokumentow/">
+          <svg class="icon" viewBox="0 0 384 512" aria-hidden="true"><path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-288-128 0c-17.7 0-32-14.3-32-32L224 0 64 0zM256 0l0 128 128 0L256 0zM112 256l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64l160 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-160 0c-8.8 0-16-7.2-16-16s7.2-16 16-16z"/></svg>
+          <h3>Skanowanie dokumentów</h3>
+          <p>Listy, świadectwa, metryki i inne papiery z rodzinnego archiwum.</p>
+          <span class="more">Zobacz szczegóły <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+        <a class="link-card" href="/renowacja-starych-zdjec/">
+          <svg class="icon" viewBox="0 0 576 512" aria-hidden="true"><path d="M234.7 42.7L197 56.8c-3 1.1-5 4-5 7.2s2 6.1 5 7.2l37.7 14.1L248.8 123c1.1 3 4 5 7.2 5s6.1-2 7.2-5l14.1-37.7L315 71.2c3-1.1 5-4 5-7.2s-2-6.1-5-7.2L277.3 42.7 263.2 5c-1.1-3-4-5-7.2-5s-6.1 2-7.2 5L234.7 42.7zM46.1 395.4c-18.7 18.7-18.7 49.1 0 67.9l34.6 34.6c18.7 18.7 49.1 18.7 67.9 0L529.9 116.5c18.7-18.7 18.7-49.1 0-67.9L495.3 14.1c-18.7-18.7-49.1-18.7-67.9 0L46.1 395.4zM484.6 82.6l-105 105-23.3-23.3 105-105 23.3 23.3zM7.5 117.2C3 118.9 0 123.2 0 128s3 9.1 7.5 10.8L64 160l21.2 56.5c1.7 4.5 6 7.5 10.8 7.5s9.1-3 10.8-7.5L128 160l56.5-21.2c4.5-1.7 7.5-6 7.5-10.8s-3-9.1-7.5-10.8L128 96 106.8 39.5C105.1 35 100.8 32 96 32s-9.1 3-10.8 7.5L64 96 7.5 117.2zm352 256c-4.5 1.7-7.5 6-7.5 10.8s3 9.1 7.5 10.8L416 416l21.2 56.5c1.7 4.5 6 7.5 10.8 7.5s9.1-3 10.8-7.5L480 416l56.5-21.2c4.5-1.7 7.5-6 7.5-10.8s-3-9.1-7.5-10.8L480 352l-21.2-56.5c-1.7-4.5-6-7.5-10.8-7.5s-9.1 3-10.8 7.5L416 352l-56.5 21.2z"/></svg>
+          <h3>Renowacja zdjęć</h3>
+          <p>Retusz rys, uzupełnianie ubytków i odbudowa brakujących fragmentów.</p>
+          <span class="more">Zobacz szczegóły <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
       </div>
     </section>
 
     <section id="o-mnie">
       <div class="about-container reveal">
-        <img class="about-photo-img" src="img/hero.jpg" alt="Profesjonalna Digitalizacja Zdjęć">
+        <picture>
+        <source type="image/avif" srcset="/img/hero-480.avif 480w, /img/hero-896.avif 896w" sizes="(max-width: 992px) 420px, 500px">
+        <source type="image/webp" srcset="/img/hero-480.webp 480w, /img/hero-896.webp 896w" sizes="(max-width: 992px) 420px, 500px">
+        <img class="about-photo-img" src="/img/hero.jpg" width="896" height="1200" alt="Skanowanie czarno-białych odbitek na skanerze płaskim w pracowni fotograficznej" loading="lazy" decoding="async">
+      </picture>
         <div class="glow-card">
           <div class="glow-card-inner about-text">
             <h2>Pasja do fotografii. <span>Indywidualne podejście.</span></h2>
-            <p>Nazywam się Paweł Chrobok. Zajmuję się profesjonalną digitalizacją fotografii, kładąc nacisk na jakość, a
-              nie na masową produkcję. Każdemu zdjęciu poświęcam czas, by cyfrowa kopia oddawała duszę oryginału.</p>
+            <p>Nazywam się Paweł Chrobok. Zajmuję się digitalizacją fotografii i stawiam na jakość, a nie na masową produkcję. Każdemu zdjęciu poświęcam czas, żeby cyfrowa kopia oddawała duszę oryginału.</p>
             <ul>
-              <li><strong>Rzemieślnicza precyzja:</strong> Wierzę, że ożywienie starych fotografii wymaga uważności.
-                Twoje pamiątki nie lądują na taśmie produkcyjnej, skanuję je indywidualnie, z szacunkiem na jaki
-                zasługują.</li>
-              <li><strong>Najwyższa dbałość:</strong> Zanim fotografia trafi pod skaner, jest starannie przygotowywana i
-                oczyszczana z powierzchownych pyłków.</li>
-              <li><strong>Korekta optyczna:</strong> Dbam o idealne kadrowanie i subtelną optymalizację kontrastu,
-                przywracając blask nawet mocno wyblakłym kadrom.</li>
-              <li><strong>Gwarancja dyskrecji:</strong> Twoje zdjęcia to prywatna historia. Gwarantuję 100% poufności na
-                każdym etapie realizacji.</li>
+              <li><strong>Rzemieślnicza precyzja:</strong> Twoje pamiątki nie lądują na taśmie produkcyjnej. Skanuję je pojedynczo, z szacunkiem, na jaki zasługują.</li>
+              <li><strong>Dbałość o materiał:</strong> Zanim fotografia trafi na skaner, oczyszczam ją z powierzchownego pyłu.</li>
+              <li><strong>Korekta obrazu:</strong> Kadruję i subtelnie poprawiam kontrast, przywracając blask nawet mocno wyblakłym zdjęciom.</li>
+              <li><strong>Dyskrecja:</strong> Twoje zdjęcia to prywatna historia. Gwarantuję poufność na każdym etapie.</li>
             </ul>
           </div>
         </div>
@@ -170,273 +151,448 @@
 
     <section id="opinie">
       <div class="section-head reveal">
-        <p>Opinie klientów</p>
-        <h2>Zaufali mi</h2>
+        <h2>Opinie klientów</h2>
       </div>
-      <div id="testimonials-data" hidden>
-        <span class="t-card" data-name="Marek K." data-source="Facebook" data-stars="5">Doskonała jakość skanów. Zdjęcia
-          z lat 90 nabrały nowego życia. Widać że każda fotografia jest traktowana z dużą starannością</span>
-        <span class="t-card" data-name="Anna S." data-source="Google" data-stars="5">Przekazałam kilka zniszczonych
-          cennych albumów rodzinnych. Świetnie je zdigitalizował i idealnie wykadrował. Świetny kontakt i pełen
-          profesjonalizm</span>
-        <span class="t-card" data-name="Tomasz L." data-source="Facebook" data-stars="5">Ekspresowa realizacja i świetna
-          jakość. Dostałem link do pobrania dokładnie w wyznaczonym terminie. Zero problemów</span>
-        <span class="t-card" data-name="Zofia T." data-source="Google" data-stars="5">Najbardziej urzekło mnie
-          indywidualne podejście. Czuć że nad każdym zdjęciem ktoś pochylił się z uwagą. Zdecydowanie warto</span>
-        <span class="t-card" data-name="Karol D." data-source="SMS" data-stars="5">Zdjęcia wyszły super jeszcze raz
-          bardzo dziękujemy</span>
-        <span class="t-card" data-name="Ewelina M." data-source="Google" data-stars="5">Zależało mi na bezpieczeństwie
-          pamiątek po dziadkach. Usługa zrealizowana rzetelnie. Fotografie wróciły w nienaruszonym stanie</span>
-        <span class="t-card" data-name="Piotr Z." data-source="Facebook" data-stars="5">Świetna opcja dla kogoś kto chce
-          zarchiwizować całą historię rodziny. Przystępne ceny i najwyższa staranność. Serdecznie polecam</span>
-        <span class="t-card" data-name="Krystyna B." data-source="SMS" data-stars="5">Piękne czyste skany bez żadnego
-          kurzu</span>
-        <span class="t-card" data-name="Danuta W." data-source="Google" data-stars="5">Wysłałam paczkę z albumami mojej
-          mamy kurierem. Wszystko wróciło w idealnym stanie a cyfrowe kopie są przepiękne</span>
-        <span class="t-card" data-name="Rafał N." data-source="Facebook" data-stars="5">Bardzo szybka komunikacja i
-          terminowa realizacja. Skany są ostre i wierne oryginałom. Na pewno wrócę z kolejną paczką</span>
-        <span class="t-card" data-name="Jacek R." data-source="SMS" data-stars="5">Profeska panie Pawle :)</span>
-        <span class="t-card" data-name="Magdalena P." data-source="Google" data-stars="5">Efekt końcowy przeszedł moje
-          najśmielsze oczekiwania</span>
-        <span class="t-card" data-name="Wojciech G." data-source="Facebook" data-stars="5">Miałem w szufladzie ze 200
-          starych zdjęć babci. Teraz mam je na dysku w świetnej jakości. Szybko sprawnie i bez stresu</span>
-        <span class="t-card" data-name="Agnieszka M." data-source="Google" data-stars="5">Wysłałam Paczkomatem i po
-          tygodniu miałam gotowe pliki. Prosto i wygodnie</span>
-        <span class="t-card" data-name="Stanisław K." data-source="SMS" data-stars="5">Syn mi pomógł wysłać zdjęcia a
-          odbiór przez link był banalnie prosty. Polecam starszym osobom które chcą zachować pamiątki</span>
-        <span class="t-card" data-name="Monika R." data-source="Google" data-stars="5">Bałam się że stare odbitki z lat
-          70 mogą się uszkodzić w transporcie ale wróciły w takim samym stanie. Skany rewelacyjne</span>
-        <span class="t-card" data-name="Adam B." data-source="Facebook" data-stars="5">Konkretna robota tak powinno to
-          wyglądać</span>
-        <span class="t-card" data-name="Barbara L." data-source="Google" data-stars="5">Zdigitalizowałam cały album
-          ślubny rodziców z 1978 roku. Teraz mogę go wyświetlać na telewizorze. Piękna sprawa</span>
-        <span class="t-card" data-name="Kamil W." data-source="SMS" data-stars="5">Szybko tanio i w dobrej jakości. Co
-          więcej trzeba</span>
-        <span class="t-card" data-name="Ewa Z." data-source="Facebook" data-stars="5">Kontakt bezproblemowy. Miło się
-          współpracuje</span>
-        <span class="t-card" data-name="Henryk S." data-source="Google" data-stars="5">Skany wyglądają lepiej niż
-          oryginały. Kolory wydają się żywsze</span>
-        <span class="t-card" data-name="Jolanta D." data-source="SMS" data-stars="4">Trochę musiałam poczekać bo dużo
-          zdjęć wysłałam ale efekt warty czekania</span>
-        <span class="t-card" data-name="Kasia J." data-source="Google" data-stars="5">Zdjęcia z komunii siostry wyszły
-          przepięknie. Widać na nich każdy szczegół. Dziękuję</span>
-        <span class="t-card" data-name="Krzysztof T." data-source="SMS" data-stars="5">Spakowałem zdjęcia do koperty
-          wysłałem i tyle. Polecam usługę</span>
-        <span class="t-card" data-name="Małgorzata L." data-source="Facebook" data-stars="5">Świetna pamiątka dla moich
-          dzieci. teraz mogę pokazać im zdjęcia z mojego dzieciństwa w dobrej jakości</span>
-        <span class="t-card" data-name="Paweł K." data-source="Google" data-stars="5">Nawet nie wiedziałem że ze starych
-          odbitek można uzyskać tak dobry rezultat.</span>
-        <span class="t-card" data-name="Magda P." data-source="SMS" data-stars="5">Dziękuję za fachowe podejście i pomoc
-          w organizacji plików</span>
-        <span class="t-card" data-name="Jacek N." data-source="Facebook" data-stars="4">Trochę długo czekałem ale
-          zdjęcia są zrobione dokładnie tak jak chciałem. Warto było</span>
-      </div>
-      <div class="marquee reveal" id="testimonials-marquee">
-        <div class="marquee-content" id="m-content-1"></div>
-        <div class="marquee-content" id="m-content-2" aria-hidden="true"></div>
-      </div>
-      <script>
-        (function () {
-          const dataContainer = document.getElementById('testimonials-data');
-          const m1 = document.getElementById('m-content-1');
-          const m2 = document.getElementById('m-content-2');
-          if (!dataContainer || !m1 || !m2) return;
-
-          let html = '';
-          const cards = dataContainer.querySelectorAll('.t-card');
-          cards.forEach(card => {
-            const name = card.getAttribute('data-name') || '';
-            const source = card.getAttribute('data-source') || '';
-            const stars = parseInt(card.getAttribute('data-stars'), 10) || 5;
-            const text = card.textContent;
-
-            const initials = name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase();
-            const starsHtml = '★'.repeat(stars) + '☆'.repeat(5 - stars);
-
-            html += `
-            <div class="testimonial-card">
-              <div class="testimonial-stars" aria-hidden="true">${starsHtml}</div>
-              <p class="testimonial-text">${text}</p>
-              <div class="testimonial-author">
-                <div class="testimonial-avatar" aria-hidden="true">${initials}</div>
-                <div>
-                  <div class="testimonial-name">${name}</div>
-                  <div class="testimonial-source">Opinia z ${source}</div>
-                </div>
-              </div>
-            </div>`;
-          });
-
-          m1.innerHTML = html;
-          m2.innerHTML = html;
-        })();
-      </script>
+      <div class="marquee" id="testimonials-marquee" tabindex="0" role="region" aria-label="Opinie klientów, lista przewijana">
+        <ul class="marquee-content">
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Doskonała jakość skanów. Zdjęcia z lat 90 nabrały nowego życia. Widać że każda fotografia jest traktowana z dużą starannością</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MK</div>
+              <div><div class="testimonial-name">Marek K.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Przekazałam kilka zniszczonych cennych albumów rodzinnych. Świetnie je zdigitalizował i idealnie wykadrował. Świetny kontakt i pełen profesjonalizm</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">AS</div>
+              <div><div class="testimonial-name">Anna S.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Ekspresowa realizacja i świetna jakość. Dostałem link do pobrania dokładnie w wyznaczonym terminie. Zero problemów</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">TL</div>
+              <div><div class="testimonial-name">Tomasz L.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Najbardziej urzekło mnie indywidualne podejście. Czuć że nad każdym zdjęciem ktoś pochylił się z uwagą. Zdecydowanie warto</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">ZT</div>
+              <div><div class="testimonial-name">Zofia T.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Zdjęcia wyszły super jeszcze raz bardzo dziękujemy</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">KD</div>
+              <div><div class="testimonial-name">Karol D.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Zależało mi na bezpieczeństwie pamiątek po dziadkach. Usługa zrealizowana rzetelnie. Fotografie wróciły w nienaruszonym stanie</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">EM</div>
+              <div><div class="testimonial-name">Ewelina M.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Świetna opcja dla kogoś kto chce zarchiwizować całą historię rodziny. Przystępne ceny i najwyższa staranność. Serdecznie polecam</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">PZ</div>
+              <div><div class="testimonial-name">Piotr Z.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Piękne czyste skany bez żadnego kurzu</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">KB</div>
+              <div><div class="testimonial-name">Krystyna B.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Wysłałam paczkę z albumami mojej mamy kurierem. Wszystko wróciło w idealnym stanie a cyfrowe kopie są przepiękne</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">DW</div>
+              <div><div class="testimonial-name">Danuta W.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Bardzo szybka komunikacja i terminowa realizacja. Skany są ostre i wierne oryginałom. Na pewno wrócę z kolejną paczką</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">RN</div>
+              <div><div class="testimonial-name">Rafał N.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Profeska panie Pawle :)</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">JR</div>
+              <div><div class="testimonial-name">Jacek R.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Efekt końcowy przeszedł moje najśmielsze oczekiwania</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MP</div>
+              <div><div class="testimonial-name">Magdalena P.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Miałem w szufladzie ze 200 starych zdjęć babci. Teraz mam je na dysku w świetnej jakości. Szybko sprawnie i bez stresu</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">WG</div>
+              <div><div class="testimonial-name">Wojciech G.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Wysłałam Paczkomatem i po tygodniu miałam gotowe pliki. Prosto i wygodnie</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">AM</div>
+              <div><div class="testimonial-name">Agnieszka M.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Syn mi pomógł wysłać zdjęcia a odbiór przez link był banalnie prosty. Polecam starszym osobom które chcą zachować pamiątki</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">SK</div>
+              <div><div class="testimonial-name">Stanisław K.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Bałam się że stare odbitki z lat 70 mogą się uszkodzić w transporcie ale wróciły w takim samym stanie. Skany rewelacyjne</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MR</div>
+              <div><div class="testimonial-name">Monika R.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Konkretna robota tak powinno to wyglądać</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">AB</div>
+              <div><div class="testimonial-name">Adam B.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Zdigitalizowałam cały album ślubny rodziców z 1978 roku. Teraz mogę go wyświetlać na telewizorze. Piękna sprawa</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">BL</div>
+              <div><div class="testimonial-name">Barbara L.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Szybko tanio i w dobrej jakości. Co więcej trzeba</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">KW</div>
+              <div><div class="testimonial-name">Kamil W.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Kontakt bezproblemowy. Miło się współpracuje</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">EZ</div>
+              <div><div class="testimonial-name">Ewa Z.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Skany wyglądają lepiej niż oryginały. Kolory wydają się żywsze</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">HS</div>
+              <div><div class="testimonial-name">Henryk S.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 4 na 5">★★★★☆</div>
+            <p class="testimonial-text">Trochę musiałam poczekać bo dużo zdjęć wysłałam ale efekt warty czekania</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">JD</div>
+              <div><div class="testimonial-name">Jolanta D.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Zdjęcia z komunii siostry wyszły przepięknie. Widać na nich każdy szczegół. Dziękuję</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">KJ</div>
+              <div><div class="testimonial-name">Kasia J.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Spakowałem zdjęcia do koperty wysłałem i tyle. Polecam usługę</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">KT</div>
+              <div><div class="testimonial-name">Krzysztof T.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Świetna pamiątka dla moich dzieci. teraz mogę pokazać im zdjęcia z mojego dzieciństwa w dobrej jakości</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">ML</div>
+              <div><div class="testimonial-name">Małgorzata L.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Nawet nie wiedziałem że ze starych odbitek można uzyskać tak dobry rezultat.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">PK</div>
+              <div><div class="testimonial-name">Paweł K.</div><div class="testimonial-source">Opinia: Google</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 5 na 5">★★★★★</div>
+            <p class="testimonial-text">Dziękuję za fachowe podejście i pomoc w organizacji plików</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MP</div>
+              <div><div class="testimonial-name">Magda P.</div><div class="testimonial-source">Opinia: SMS</div></div>
+            </div>
+          </li>
+          <li class="testimonial-card">
+            <div class="testimonial-stars" role="img" aria-label="Ocena: 4 na 5">★★★★☆</div>
+            <p class="testimonial-text">Trochę długo czekałem ale zdjęcia są zrobione dokładnie tak jak chciałem. Warto było</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">JN</div>
+              <div><div class="testimonial-name">Jacek N.</div><div class="testimonial-source">Opinia: Facebook</div></div>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
     <section id="jak-to-dziala">
       <div class="section-head reveal">
-        <p>Proces współpracy</p>
-        <h2>Jak to działa?</h2>
+        <h2>Jak działa skanowanie wysyłkowe?</h2>
       </div>
-      <div class="timeline reveal">
-        <div class="timeline-step">
-          <div class="timeline-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></div>
+      <ol class="timeline">
+        <li class="timeline-step reveal">
+          <div class="timeline-icon"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg></div>
           <div class="timeline-body">
             <span class="timeline-tag">Krok 1</span>
             <h3>Kontakt i wycena</h3>
-            <p>Napisz lub zadzwoń opisz co chcesz zdigitalizować (ile zdjęć, albumów, w jakim są stanie). Przygotowuję
-              indywidualną wycenę i ustalam szczegóły.</p>
+            <p>Napisz lub zadzwoń i opisz, co chcesz zdigitalizować: ile masz zdjęć lub albumów i w jakim są stanie. Przygotuję indywidualną wycenę i ustalimy szczegóły.</p>
           </div>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-icon"><i class="fas fa-box" aria-hidden="true"></i></div>
+        </li>
+        <li class="timeline-step reveal">
+          <div class="timeline-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M50.7 58.5L0 160l208 0 0-128L93.7 32C75.5 32 58.9 42.3 50.7 58.5zM240 160l208 0L397.3 58.5C389.1 42.3 372.5 32 354.3 32L240 32l0 128zm208 32L0 192 0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-224z"/></svg></div>
           <div class="timeline-body">
             <span class="timeline-tag">Krok 2</span>
             <h3>Wysyłka materiałów do mnie</h3>
-            <p>Pakujesz zdjęcia według prostych wskazówek (patrz niżej) i wysyłasz przesyłkę kurierską lub Paczkomatem.
-              Koszt wysyłki leży po Twojej stronie.</p>
+            <p>Pakujesz zdjęcia według prostych wskazówek i nadajesz przesyłkę kurierem lub Paczkomatem. Koszt wysyłki do mnie leży po Twojej stronie.</p>
           </div>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-icon"><i class="fas fa-file-image" aria-hidden="true"></i></div>
+        </li>
+        <li class="timeline-step reveal">
+          <div class="timeline-icon"><svg class="icon" viewBox="0 0 384 512" aria-hidden="true"><path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-288-128 0c-17.7 0-32-14.3-32-32L224 0 64 0zM256 0l0 128 128 0L256 0zM64 256a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm152 32c5.3 0 10.2 2.6 13.2 6.9l88 128c3.4 4.9 3.7 11.3 1 16.5s-8.2 8.6-14.2 8.6l-88 0-40 0-48 0-48 0c-5.8 0-11.1-3.1-13.9-8.1s-2.8-11.2 .2-16.1l48-80c2.9-4.8 8.1-7.8 13.7-7.8s10.8 2.9 13.7 7.8l12.8 21.4 48.3-70.2c3-4.3 7.9-6.9 13.2-6.9z"/></svg></div>
           <div class="timeline-body">
             <span class="timeline-tag">Krok 3</span>
             <h3>Skanowanie i obróbka</h3>
-            <p>Każde zdjęcie układam ręcznie na skanerze, dobieram optymalną rozdzielczość, a następnie kadruję,
-              poziomowuję i koryguję kontrast by wyciągnąć ze skanu to co najlepsze.</p>
+            <p>Każde zdjęcie układam ręcznie na skanerze i dobieram optymalną rozdzielczość. Potem kadruję, poziomuję i koryguję kontrast, żeby wydobyć ze skanu to, co najlepsze.</p>
           </div>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-icon"><i class="fas fa-cloud-arrow-down" aria-hidden="true"></i></div>
+        </li>
+        <li class="timeline-step reveal">
+          <div class="timeline-icon"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true"><path d="M144 480C64.5 480 0 415.5 0 336c0-62.8 40.2-116.2 96.2-135.9c-.1-2.7-.2-5.4-.2-8.1c0-88.4 71.6-160 160-160c59.3 0 111 32.2 138.7 80.2C409.9 102 428.3 96 448 96c53 0 96 43 96 96c0 12.2-2.3 23.8-6.4 34.6C596 238.4 640 290.1 640 352c0 70.7-57.3 128-128 128l-368 0zm79-167l80 80c9.4 9.4 24.6 9.4 33.9 0l80-80c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-39 39L344 184c0-13.3-10.7-24-24-24s-24 10.7-24 24l0 134.1-39-39c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9z"/></svg></div>
           <div class="timeline-body">
             <span class="timeline-tag">Krok 4</span>
             <h3>Odbiór cyfrowych kopii</h3>
-            <p>Pliki w wysokiej rozdzielczości otrzymujesz przez bezpieczny szyfrowany link do pobrania. Na życzenie
-              mogę też nagrać je na pendrive.</p>
+            <p>Pliki w wysokiej rozdzielczości otrzymujesz przez bezpieczny, szyfrowany link. Na życzenie mogę też nagrać je na pendrive.</p>
           </div>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-icon"><i class="fas fa-truck" aria-hidden="true"></i></div>
+        </li>
+        <li class="timeline-step reveal">
+          <div class="timeline-icon"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true"><path d="M48 0C21.5 0 0 21.5 0 48L0 368c0 26.5 21.5 48 48 48l16 0c0 53 43 96 96 96s96-43 96-96l128 0c0 53 43 96 96 96s96-43 96-96l32 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l0-64 0-32 0-18.7c0-17-6.7-33.3-18.7-45.3L512 114.7c-12-12-28.3-18.7-45.3-18.7L416 96l0-48c0-26.5-21.5-48-48-48L48 0zM416 160l50.7 0L544 237.3l0 18.7-128 0 0-96zM112 416a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm368-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg></div>
           <div class="timeline-body">
             <span class="timeline-tag">Krok 5</span>
             <h3>Zwrot oryginałów</h3>
-            <p>Twoje oryginalne zdjęcia pakuję z najwyższą starannością i odsyłam kurierem na mój koszt. Wracają do
-              Ciebie dokładnie w takim stanie w jakim je otrzymałem.</p>
+            <p>Oryginalne zdjęcia pakuję z najwyższą starannością i odsyłam kurierem na mój koszt. Wracają w takim stanie, w jakim je otrzymałem.</p>
           </div>
-        </div>
-      </div>
+        </li>
+      </ol>
     </section>
-    <section id="poradnik">
-      <div class="guide-block reveal">
-        <div class="section-head">
-          <p>Poradnik pakowania</p>
-          <h2>Jak bezpiecznie zapakować zdjęcia do wysyłki?</h2>
+
+    <section id="wycena">
+      <div class="quote">
+        <div class="quote-text">
+          <h2>Ile kosztuje skanowanie zdjęć?</h2>
+          <p>Każde zlecenie wyceniam indywidualnie, zanim cokolwiek wyślesz. Na cenę wpływają:</p>
+          <ul>
+            <li><strong>liczba</strong> zdjęć, stron albumu lub dokumentów,</li>
+            <li><strong>stan materiału,</strong> na przykład sklejone lub kruche odbitki,</li>
+            <li><strong>renowacja,</strong> jeśli chcesz naprawić uszkodzone zdjęcia,</li>
+            <li><strong>pendrive,</strong> jeśli wolisz go od linku do pobrania.</li>
+          </ul>
+          <p>Kadrowanie, poziomowanie i korekta kontrastu są w standardzie. Odesłanie oryginałów także.</p>
         </div>
-        <p class="guide-intro">Zadbaj o to by Twoje pamiątki dotarły w idealnym stanie. Kilka prostych zasad wystarczy
-          żeby przesyłka była w pełni bezpieczna.</p>
-        <div class="guide-grid">
-          <div class="guide-card">
-            <i class="fas fa-layer-group" aria-hidden="true"></i>
-            <span class="guide-tag">Zasada 1</span>
-            <h3>Przekładaj zdjęcia</h3>
-            <p>Między kolejne warstwy zdjęć wkładaj czyste kartki papieru lub bibułki. Zapobiega to sklejaniu się i
-              zarysowaniu powierzchni fotografii.</p>
+        <form class="form-card" id="quote-form">
+          <div class="field">
+            <label for="q-material">Co chcesz zdigitalizować?</label>
+            <select id="q-material" name="material" required>
+              <option>Pojedyncze zdjęcia</option>
+              <option>Album ze zdjęciami</option>
+              <option>Dokumenty lub listy</option>
+              <option>Zdjęcie do renowacji</option>
+              <option>Kilka rodzajów / coś innego</option>
+            </select>
           </div>
-          <div class="guide-card">
-            <i class="fas fa-shield-halved" aria-hidden="true"></i>
-            <span class="guide-tag">Zasada 2</span>
-            <h3>Sztywne podłoże</h3>
-            <p>Umieść zdjęcia między dwie sztywne tektury (np. z pudełka po butach). Dzięki temu przesyłka nie zgnie się
-              podczas transportu.</p>
+          <div class="field">
+            <label for="q-ilosc">Ile mniej więcej?</label>
+            <input id="q-ilosc" name="ilosc" type="text" placeholder="np. 200 zdjęć, 2 albumy" required>
           </div>
-          <div class="guide-card">
-            <i class="fas fa-droplet-slash" aria-hidden="true"></i>
-            <span class="guide-tag">Zasada 3</span>
-            <h3>Ochrona przed wilgocią</h3>
-            <p>Całość włóż do foliowej torebki strunowej lub owiń w folię stretch. Chroni to materiały przed ewentualną
-              wilgocią w transporcie.</p>
+          <div class="field">
+            <label for="q-stan">W jakim są stanie?</label>
+            <select id="q-stan" name="stan">
+              <option>Dobry</option>
+              <option>Wyblakłe lub zakurzone</option>
+              <option>Część jest uszkodzona</option>
+              <option>Nie wiem / różnie</option>
+            </select>
           </div>
-          <div class="guide-card">
-            <i class="fas fa-feather" aria-hidden="true"></i>
-            <span class="guide-tag">Zasada 4</span>
-            <h3>Wypełnij puste przestrzenie</h3>
-            <p>Wolne miejsce w kartonie wypełnij zmiętym papierem lub folią bąbelkową. Zdjęcia nie powinny się przesuwać
-              w trakcie transportu.</p>
+          <div class="field">
+            <label for="q-uwagi">Uwagi (opcjonalnie)</label>
+            <textarea id="q-uwagi" name="uwagi" rows="3"></textarea>
           </div>
-          <div class="guide-card">
-            <i class="fas fa-book-open" aria-hidden="true"></i>
-            <span class="guide-tag">Zasada 5</span>
-            <h3>Albumy? Żaden problem</h3>
-            <p>Albumy możesz wysłać w całości nie trzeba wyciągać zdjęć. Owiń album w folię bąbelkową i zabezpiecz
-              tak by się nie otwierał w trakcie drogi.</p>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" value="email"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg> Przygotuj e-mail</button>
+            <button class="btn" type="submit" value="sms"><svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M256 448c141.4 0 256-93.1 256-208S397.4 32 256 32S0 125.1 0 240c0 45.1 17.7 86.8 47.7 120.9c-1.9 24.5-11.4 46.3-21.4 62.9c-5.5 9.2-11.1 16.6-15.2 21.6c-2.1 2.5-3.7 4.4-4.9 5.7c-.6 .6-1 1.1-1.3 1.4l-.3 .3c0 0 0 0 0 0c0 0 0 0 0 0s0 0 0 0s0 0 0 0c-4.6 4.6-5.9 11.4-3.4 17.4c2.5 6 8.3 9.9 14.8 9.9c28.7 0 57.6-8.9 81.6-19.3c22.9-10 42.4-21.9 54.3-30.6c31.8 11.5 67 17.9 104.1 17.9zM96 212.8c0-20.3 16.5-36.8 36.8-36.8l19.2 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-19.2 0c-2.7 0-4.8 2.2-4.8 4.8c0 1.6 .8 3.1 2.2 4l29.4 19.6c10.3 6.8 16.4 18.3 16.4 30.7c0 20.3-16.5 36.8-36.8 36.8L112 304c-8.8 0-16-7.2-16-16s7.2-16 16-16l27.2 0c2.7 0 4.8-2.2 4.8-4.8c0-1.6-.8-3.1-2.2-4l-29.4-19.6C102.2 236.7 96 225.2 96 212.8zM372.8 176l19.2 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-19.2 0c-2.7 0-4.8 2.2-4.8 4.8c0 1.6 .8 3.1 2.2 4l29.4 19.6c10.2 6.8 16.4 18.3 16.4 30.7c0 20.3-16.5 36.8-36.8 36.8L352 304c-8.8 0-16-7.2-16-16s7.2-16 16-16l27.2 0c2.7 0 4.8-2.2 4.8-4.8c0-1.6-.8-3.1-2.2-4l-29.4-19.6c-10.2-6.8-16.4-18.3-16.4-30.7c0-20.3 16.5-36.8 36.8-36.8zm-152 6.4L256 229.3l35.2-46.9c4.1-5.5 11.3-7.8 17.9-5.6s10.9 8.3 10.9 15.2l0 96c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-48-19.2 25.6c-3 4-7.8 6.4-12.8 6.4s-9.8-2.4-12.8-6.4L224 240l0 48c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-96c0-6.9 4.4-13 10.9-15.2s13.7 .1 17.9 5.6z"/></svg> Przygotuj SMS</button>
           </div>
-          <div class="guide-card">
-            <i class="fas fa-tag" aria-hidden="true"></i>
-            <span class="guide-tag">Zasada 6</span>
-            <h3>Oznacz przesyłkę</h3>
-            <p>Naklejkę lub kartkę z napisem OSTROŻNIE ZDJĘCIA na paczce. To sygnał dla kuriera że zawartość jest
-              delikatna i wymaga uwagi.</p>
-          </div>
-        </div>
-        <div class="guide-note">
-          <strong>Nie masz kartonów ani folii bąbelkowej?</strong> Napisz do mnie a pomogę Ci dobrać najlepsze
-          rozwiązanie ze zwykłych materiałów dostępnych w domu. <a href="#kontakt">Zapytaj o szczegóły</a>.
-        </div>
+          <p class="form-note">Otworzy się Twój program pocztowy lub aplikacja SMS z gotową treścią. Możesz ją zmienić przed wysłaniem.</p>
+          <p class="form-note" id="quote-status" role="status" hidden>Nic się nie otworzyło? Napisz bezpośrednio na <a href="mailto:kontakt@skanujfoty.pl">kontakt@skanujfoty.pl</a> lub zadzwoń: <a href="tel:+48664663603">664 663 603</a>.</p>
+        </form>
       </div>
     </section>
 
     <section id="faq">
       <div class="section-head reveal">
-        <p>FAQ</p>
         <h2>Najczęściej zadawane pytania</h2>
       </div>
       <div class="faq-block reveal">
         <div class="faq-list">
           <details class="faq-item">
-            <summary>
-              <span>Jak wysłać zdjęcia i czy to bezpieczne?</span>
-              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
-            </summary>
-            <div class="faq-answer">
-              <p>Zdjęcia wysyłasz kurierem lub Paczkomatem. Wyżej na stronie znajdziesz poradnik pakowania krok po
-                kroku. Po zakończeniu pracy odsyłam oryginały na mój koszt zapakowane z najwyższą starannością.
-                Dotychczas żadna przesyłka nie uległa uszkodzeniu.</p>
-            </div>
+            <summary><span>Ile kosztuje skanowanie zdjęć?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>Każde zlecenie wyceniam indywidualnie. Cena zależy od liczby zdjęć lub stron albumu, ich stanu i ewentualnej renowacji. Podaj te informacje w <a href="/#wycena">formularzu</a> albo zadzwoń: 664&nbsp;663&nbsp;603.</p></div>
           </details>
           <details class="faq-item">
-            <summary>
-              <span>Jak długo trwa realizacja?</span>
-              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
-            </summary>
-            <div class="faq-answer">
-              <p>Zależy od ilości zdjęć. Przy standardowym zleceniu (kilkadziesiąt do kilkuset zdjęć) zamykam się w
-                kilka dni roboczych. Przy większych archiwach ustalamy termin indywidualnie przed rozpoczęciem pracy.
-              </p>
-            </div>
+            <summary><span>Jak wysłać zdjęcia i czy to bezpieczne?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>Zdjęcia wysyłasz kurierem lub Paczkomatem. Skorzystaj z <a href="/poradnik/jak-zapakowac-zdjecia-do-wysylki/">poradnika pakowania</a> krok po kroku. Po zakończeniu pracy odsyłam oryginały na mój koszt, zapakowane z najwyższą starannością. Dotychczas żadna przesyłka nie uległa uszkodzeniu.</p></div>
           </details>
           <details class="faq-item">
-            <summary>
-              <span>Czy poprawiacie zniszczone zdjęcia?</span>
-              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
-            </summary>
-            <div class="faq-answer">
-              <p>W standardzie każdy skan przechodzi kadrowanie, poziomowanie i korektę kontrastu. Jeśli zdjęcia
-                wymagają głębszej renowacji (uzupełnienie ubytków, retusz rys, odbudowa brakujących fragmentów) mogę to
-                zrobić jako usługę dodatkową. Napisz lub zadzwoń to wycenię.</p>
-            </div>
+            <summary><span>Jak długo trwa realizacja?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>Zależy od liczby zdjęć. Standardowe zlecenie, czyli od kilkudziesięciu do kilkuset zdjęć, zamykam w kilka dni roboczych. Przy większych archiwach ustalamy termin indywidualnie przed rozpoczęciem pracy.</p></div>
           </details>
           <details class="faq-item">
-            <summary>
-              <span>W jakim formacie dostanę pliki?</span>
-              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
-            </summary>
-            <div class="faq-answer">
-              <p>Gotowe skany w wysokiej rozdzielczości (600 DPI i więcej) wysyłam przez szyfrowany link do pobrania z
-                chmury. Na życzenie mogę też nagrać je na pendrive i odesłać razem z oryginałami.</p>
-            </div>
+            <summary><span>W jakiej rozdzielczości skanujesz zdjęcia?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>Skanuję w 600 DPI i więcej, dobierając rozdzielczość do wielkości odbitki. Co to oznacza w praktyce, wyjaśniam w poradniku o <a href="/poradnik/jaka-rozdzielczosc-skanowania-zdjec/">rozdzielczości skanowania</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Czy poprawiasz zniszczone zdjęcia?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>W standardzie każdy skan przechodzi kadrowanie, poziomowanie i korektę kontrastu. Głębszą <a href="/renowacja-starych-zdjec/">renowację</a>, czyli retusz rys, uzupełnienie ubytków i odbudowę brakujących fragmentów, wykonuję jako usługę dodatkową.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Jak otrzymam gotowe pliki?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>Przez szyfrowany link do pobrania z chmury. Na życzenie mogę też nagrać skany na pendrive i odesłać razem z oryginałami.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Czy muszę wyjmować zdjęcia z albumu?</span><span class="faq-icon"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 144L48 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0 0 144c0 17.7 14.3 32 32 32s32-14.3 32-32l0-144 144 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-144 0 0-144z"/></svg></span></summary>
+            <div class="faq-answer"><p>Nie. Album możesz wysłać w całości. Zobacz, jak wygląda <a href="/skanowanie-albumow/">skanowanie albumów</a>.</p></div>
           </details>
         </div>
+      </div>
+    </section>
+
+    <section id="poradnik">
+      <div class="guide-block">
+        <div class="section-head reveal">
+          <h2>Jak zapakować zdjęcia do wysyłki?</h2>
+        </div>
+        <p class="guide-intro">Kilka prostych zasad wystarczy, żeby Twoje pamiątki dotarły w idealnym stanie.</p>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <svg class="icon" viewBox="0 0 576 512" aria-hidden="true"><path d="M264.5 5.2c14.9-6.9 32.1-6.9 47 0l218.6 101c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 149.8C37.4 145.8 32 137.3 32 128s5.4-17.9 13.9-21.8L264.5 5.2zM476.9 209.6l53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 277.8C37.4 273.8 32 265.3 32 256s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0l152-70.2zm-152 198.2l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 405.8C37.4 401.8 32 393.3 32 384s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0z"/></svg>
+            <span class="guide-tag">Zasada 1</span>
+            <h3>Przekładaj zdjęcia</h3>
+            <p>Między warstwy zdjęć wkładaj czyste kartki papieru lub bibułę. Zapobiega to sklejaniu się i zarysowaniu fotografii.</p>
+          </div>
+          <div class="guide-card">
+            <svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8l0 378.1C394 378 431.1 230.1 432 141.4L256 66.8s0 0 0 0z"/></svg>
+            <span class="guide-tag">Zasada 2</span>
+            <h3>Usztywnij paczkę</h3>
+            <p>Umieść zdjęcia między dwiema sztywnymi tekturami, na przykład z pudełka po butach. Przesyłka nie zegnie się w transporcie.</p>
+          </div>
+          <div class="guide-card">
+            <svg class="icon" viewBox="0 0 640 512" aria-hidden="true"><path d="M320 512c53.2 0 101.4-21.6 136.1-56.6l-298.3-235C140 257.1 128 292.3 128 320c0 106 86 192 192 192zM505.2 370.7c4.4-16.2 6.8-33.1 6.8-50.7c0-91.2-130.2-262.3-166.6-308.3C339.4 4.2 330.5 0 320.9 0l-1.8 0c-9.6 0-18.5 4.2-24.5 11.7C277.8 33 240.7 81.3 205.8 136L38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L505.2 370.7zM224 336c0 44.2 35.8 80 80 80c8.8 0 16 7.2 16 16s-7.2 16-16 16c-61.9 0-112-50.1-112-112c0-8.8 7.2-16 16-16s16 7.2 16 16z"/></svg>
+            <span class="guide-tag">Zasada 3</span>
+            <h3>Chroń przed wilgocią</h3>
+            <p>Całość włóż do torebki strunowej lub owiń folią stretch.</p>
+          </div>
+          <div class="guide-card">
+            <svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M278.5 215.6L23 471c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l57-57 68 0c49.7 0 97.9-14.4 139-41c11.1-7.2 5.5-23-7.8-23c-5.1 0-9.2-4.1-9.2-9.2c0-4.1 2.7-7.6 6.5-8.8l81-24.3c2.5-.8 4.8-2.1 6.7-4l22.4-22.4c10.1-10.1 2.9-27.3-11.3-27.3l-32.2 0c-5.1 0-9.2-4.1-9.2-9.2c0-4.1 2.7-7.6 6.5-8.8l112-33.6c4-1.2 7.4-3.9 9.3-7.7C506.4 207.6 512 184.1 512 160c0-41-16.3-80.3-45.3-109.3l-5.5-5.5C432.3 16.3 393 0 352 0s-80.3 16.3-109.3 45.3L139 149C91 197 64 262.1 64 330l0 55.3L253.6 195.8c6.2-6.2 16.4-6.2 22.6 0c5.4 5.4 6.1 13.6 2.2 19.8z"/></svg>
+            <span class="guide-tag">Zasada 4</span>
+            <h3>Wypełnij puste miejsca</h3>
+            <p>Wolną przestrzeń w kartonie wypełnij zmiętym papierem lub folią bąbelkową, żeby nic się nie przesuwało.</p>
+          </div>
+          <div class="guide-card">
+            <svg class="icon" viewBox="0 0 576 512" aria-hidden="true"><path d="M249.6 471.5c10.8 3.8 22.4-4.1 22.4-15.5l0-377.4c0-4.2-1.6-8.4-5-11C247.4 52 202.4 32 144 32C93.5 32 46.3 45.3 18.1 56.1C6.8 60.5 0 71.7 0 83.8L0 454.1c0 11.9 12.8 20.2 24.1 16.5C55.6 460.1 105.5 448 144 448c33.9 0 79 14 105.6 23.5zm76.8 0C353 462 398.1 448 432 448c38.5 0 88.4 12.1 119.9 22.6c11.3 3.8 24.1-4.6 24.1-16.5l0-370.3c0-12.1-6.8-23.3-18.1-27.6C529.7 45.3 482.5 32 432 32c-58.4 0-103.4 20-123 35.6c-3.3 2.6-5 6.8-5 11L304 456c0 11.4 11.7 19.3 22.4 15.5z"/></svg>
+            <span class="guide-tag">Zasada 5</span>
+            <h3>Albumy wysyłaj w całości</h3>
+            <p>Nie trzeba wyciągać zdjęć. Owiń album folią bąbelkową i zabezpiecz, żeby się nie otwierał.</p>
+          </div>
+          <div class="guide-card">
+            <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M0 80L0 229.5c0 17 6.7 33.3 18.7 45.3l176 176c25 25 65.5 25 90.5 0L418.7 317.3c25-25 25-65.5 0-90.5l-176-176c-12-12-28.3-18.7-45.3-18.7L48 32C21.5 32 0 53.5 0 80zm112 32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"/></svg>
+            <span class="guide-tag">Zasada 6</span>
+            <h3>Oznacz przesyłkę</h3>
+            <p>Naklej kartkę z napisem „OSTROŻNIE, ZDJĘCIA”. To sygnał, że zawartość jest delikatna.</p>
+          </div>
+        </div>
+        <div class="guide-note"><strong>Nie masz kartonu ani folii bąbelkowej?</strong> Napisz do mnie, a pomogę Ci dobrać rozwiązanie z materiałów dostępnych w domu. <a href="#kontakt">Zapytaj o szczegóły</a>.</div>
+        <div class="section-head section-more"><h2>Poradnik</h2></div>
+        <div class="link-grid">
+        <a class="link-card" href="/poradnik/jak-zapakowac-zdjecia-do-wysylki/">
+          <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M50.7 58.5L0 160l208 0 0-128L93.7 32C75.5 32 58.9 42.3 50.7 58.5zM240 160l208 0L397.3 58.5C389.1 42.3 372.5 32 354.3 32L240 32l0 128zm208 32L0 192 0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-224z"/></svg>
+          <h3>Jak zapakować zdjęcia do wysyłki</h3>
+          <p>Sześć zasad, dzięki którym odbitki i albumy dotrą bez zagięć i wilgoci.</p>
+          <span class="more">Czytaj poradnik <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+        <a class="link-card" href="/poradnik/jaka-rozdzielczosc-skanowania-zdjec/">
+          <svg class="icon" viewBox="0 0 384 512" aria-hidden="true"><path d="M64 0C28.7 0 0 28.7 0 64L0 448c0 35.3 28.7 64 64 64l256 0c35.3 0 64-28.7 64-64l0-384c0-35.3-28.7-64-64-64L64 0zM96 64l192 0c17.7 0 32 14.3 32 32l0 32c0 17.7-14.3 32-32 32L96 160c-17.7 0-32-14.3-32-32l0-32c0-17.7 14.3-32 32-32zm32 160a32 32 0 1 1 -64 0 32 32 0 1 1 64 0zM96 352a32 32 0 1 1 0-64 32 32 0 1 1 0 64zM64 416c0-17.7 14.3-32 32-32l96 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-96 0c-17.7 0-32-14.3-32-32zM192 256a32 32 0 1 1 0-64 32 32 0 1 1 0 64zm32 64a32 32 0 1 1 -64 0 32 32 0 1 1 64 0zm64-64a32 32 0 1 1 0-64 32 32 0 1 1 0 64zm32 64a32 32 0 1 1 -64 0 32 32 0 1 1 64 0zM288 448a32 32 0 1 1 0-64 32 32 0 1 1 0 64z"/></svg>
+          <h3>Jaka rozdzielczość (DPI) do skanowania zdjęć</h3>
+          <p>300, 600 czy 1200 DPI? Tabela, kalkulator i proste zasady wyboru.</p>
+          <span class="more">Czytaj poradnik <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+        <a class="link-card" href="/poradnik/telefon-skaner-czy-usluga/">
+          <svg class="icon" viewBox="0 0 576 512" aria-hidden="true"><path d="M160 32c-35.3 0-64 28.7-64 64l0 224c0 35.3 28.7 64 64 64l352 0c35.3 0 64-28.7 64-64l0-224c0-35.3-28.7-64-64-64L160 32zM396 138.7l96 144c4.9 7.4 5.4 16.8 1.2 24.6S480.9 320 472 320l-144 0-48 0-80 0c-9.2 0-17.6-5.3-21.6-13.6s-2.9-18.2 2.9-25.4l64-80c4.6-5.7 11.4-9 18.7-9s14.2 3.3 18.7 9l17.3 21.6 56-84C360.5 132 368 128 376 128s15.5 4 20 10.7zM192 128a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zM48 120c0-13.3-10.7-24-24-24S0 106.7 0 120L0 344c0 75.1 60.9 136 136 136l320 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-320 0c-48.6 0-88-39.4-88-88l0-224z"/></svg>
+          <h3>Telefon, skaner czy usługa</h3>
+          <p>Trzy sposoby digitalizacji zdjęć. Kiedy zrobić to samemu, a kiedy zlecić.</p>
+          <span class="more">Czytaj poradnik <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+        <a class="link-card" href="/poradnik/jak-przechowywac-stare-zdjecia/">
+          <svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8l0 378.1C394 378 431.1 230.1 432 141.4L256 66.8s0 0 0 0z"/></svg>
+          <h3>Jak przechowywać stare zdjęcia</h3>
+          <p>Temperatura, wilgotność, koperty i miejsca w domu, których lepiej unikać.</p>
+          <span class="more">Czytaj poradnik <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></span>
+        </a>
+      </div>
+        <p class="section-more"><a href="/poradnik/" class="btn">Wszystkie poradniki <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></p>
       </div>
     </section>
 
@@ -445,32 +601,63 @@
         <h2>Kontakt</h2>
         <div class="contact-grid">
           <div class="info-box box-primary">
-            <i class="fas fa-phone" aria-hidden="true"></i>
-            <h3><a href="tel:+48664663603" aria-label="Zadzwoń: 664 663 603">+48 664 663 603</a></h3>
-            <p>Zapraszam do kontaktu telefonicznego aby omówić wycenę Twojego archiwum.</p>
-            <div class="address-tag"><i class="fas fa-truck" aria-hidden="true"></i> Wysyłka na terenie całej Polski
-            </div>
+            <svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
+            <h3><a href="tel:+48664663603">+48 664 663 603</a></h3>
+            <p>Zadzwoń, żeby omówić wycenę Twojego archiwum.</p>
+            <div class="address-tag"><svg class="icon" viewBox="0 0 640 512" aria-hidden="true"><path d="M48 0C21.5 0 0 21.5 0 48L0 368c0 26.5 21.5 48 48 48l16 0c0 53 43 96 96 96s96-43 96-96l128 0c0 53 43 96 96 96s96-43 96-96l32 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l0-64 0-32 0-18.7c0-17-6.7-33.3-18.7-45.3L512 114.7c-12-12-28.3-18.7-45.3-18.7L416 96l0-48c0-26.5-21.5-48-48-48L48 0zM416 160l50.7 0L544 237.3l0 18.7-128 0 0-96zM112 416a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm368-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg> Obsługa wysyłkowa na terenie całej Polski</div>
           </div>
-          <div class="info-box" style="opacity: 0.8; grid-column: 1 / -1;">
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-            <h3 style="font-size: 28px;"><a href="mailto:kontakt@skanujfoty.pl"
-                aria-label="Napisz e-mail: kontakt@skanujfoty.pl">kontakt@skanujfoty.pl</a></h3>
-            <p>Możesz także napisać wiadomość jeśli masz szczegółowe pytania przed przekazaniem materiałów.</p>
+          <div class="info-box">
+            <svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
+            <h3><a href="mailto:kontakt@skanujfoty.pl">kontakt@skanujfoty.pl</a></h3>
+            <p>Masz szczegółowe pytania? Napisz przed wysłaniem materiałów.</p>
           </div>
         </div>
       </div>
     </section>
-
   </main>
 
-  <footer>
-    &copy; <b>skanujfoty.pl</b>
-    <script>new Date().getFullYear() > document.write(" - " + new Date().getFullYear())</script>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h2>skanujfoty.pl</h2>
+        <p>Digitalizacja zdjęć, albumów i dokumentów. Paweł Chrobok. Obsługa wysyłkowa na terenie całej Polski.</p>
+      </div>
+      <div>
+        <h2>Usługi</h2>
+        <ul>
+          <li><a href="/skanowanie-zdjec/">Skanowanie zdjęć</a></li>
+          <li><a href="/skanowanie-albumow/">Skanowanie albumów</a></li>
+          <li><a href="/skanowanie-dokumentow/">Skanowanie dokumentów</a></li>
+          <li><a href="/renowacja-starych-zdjec/">Renowacja zdjęć</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Poradnik</h2>
+        <ul>
+          <li><a href="/poradnik/jak-zapakowac-zdjecia-do-wysylki/">Jak zapakować zdjęcia do wysyłki</a></li>
+          <li><a href="/poradnik/jaka-rozdzielczosc-skanowania-zdjec/">Jaka rozdzielczość (DPI) do skanowania zdjęć</a></li>
+          <li><a href="/poradnik/telefon-skaner-czy-usluga/">Telefon, skaner czy usługa</a></li>
+          <li><a href="/poradnik/jak-przechowywac-stare-zdjecia/">Jak przechowywać stare zdjęcia</a></li>
+          <li><a href="/poradnik/jak-uporzadkowac-rodzinne-archiwum-zdjec/">Jak uporządkować rodzinne archiwum zdjęć</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li><a href="tel:+48664663603">+48 664 663 603</a></li>
+          <li><a href="mailto:kontakt@skanujfoty.pl">kontakt@skanujfoty.pl</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <b>skanujfoty.pl</b> 2026</span>
+      <a href="/polityka-prywatnosci.html">Polityka prywatności</a>
+      <button type="button" class="link-btn" data-cookie-settings>Ustawienia cookies</button>
+    </div>
   </footer>
 
-  <div id="cookie-bar" role="dialog" aria-live="polite" aria-label="Informacja o plikach cookie">
-    <p>Ta strona używa plików cookie do analizy ruchu i optymalizacji. <a href="/polityka-prywatnosci.html">Więcej</a>
-    </p>
+  <div id="cookie-bar" role="region" aria-label="Informacja o plikach cookie">
+    <p>Ta strona używa plików cookie do analizy ruchu i optymalizacji. <a href="/polityka-prywatnosci.html">Więcej</a></p>
     <div class="cookie-actions">
       <button type="button" id="cookie-decline">Odrzuć</button>
       <button type="button" id="cookie-accept">Akceptuję</button>
